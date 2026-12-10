@@ -15,11 +15,15 @@
     --link-color: #58a6ff;
     --card-bg: #161b22;
     --border-color: #30363d;
-    --hover-shadow: rgba(255, 255, 255, 0.1);
+    --hover-shadow: rgba(255, 255, 255, 0.08);
 }
 
 * {
     box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
 }
 
 body {
@@ -33,7 +37,7 @@ body {
 }
 
 p, li {
-    font-size: 1.1rem; 
+    font-size: 1.1rem;
 }
 
 h1 {
@@ -87,10 +91,15 @@ button {
     border-radius: 30px;
     cursor: pointer;
     font-weight: bold;
-    font-size: 1.05rem;
+    font-size: 1rem;
+    transition: opacity 0.2s;
 }
 
-/*  NAV BANNER  */
+button:hover {
+    opacity: 0.85;
+}
+
+/* NAV BANNER */
 .nav-banner {
     display: flex;
     gap: 30px;
@@ -115,7 +124,7 @@ button {
 }
 
 section {
-    margin-bottom: 150px;
+    margin-bottom: 140px;
     display: grid;
     grid-template-columns: 1fr;
     gap: 30px;
@@ -153,7 +162,7 @@ section {
     gap: 30px;
 }
 
-/*  PROJECT CARD  */
+/* PROJECT CARD */
 .project-card {
     display: block;
     background-color: var(--card-bg);
@@ -172,18 +181,20 @@ section {
 
 .project-card h3 {
     color: var(--text-color);
-    margin-bottom: 15px;
+    margin-bottom: 12px;
 }
 
 .project-card:hover h3 {
     color: var(--link-color);
 }
 
-html {
-    scroll-behavior: smooth;
+.project-focus {
+    font-size: 0.95rem;
+    color: var(--text-muted);
+    font-weight: 500;
 }
 
-/*  FOOTER  */
+/* FOOTER */
 footer {
     text-align: center;
     padding: 40px 0 20px 0;
@@ -199,7 +210,7 @@ footer p {
 
 footer a {
     color: var(--text-muted);
-    text-decoration: underline;
+    text-decoration: underline;/* NAV BANNER */
 }
 
 footer a:hover {
