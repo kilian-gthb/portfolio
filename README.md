@@ -14,7 +14,7 @@ Ce dépôt contient le code source de mon portfolio personnel. Il présente mes 
 
 ## 🛠️ Stack Technique du Portfolio
 
-- **Langages :** HTML5, CSS3, JavaScript (Vanilla)
+- **Langages :** HTML, CSS, JavaScript
 - **Hébergement :** GitHub Pages (HTTPS activé, déploiement continu via Git)
 - **Outils :** Git, GitHub, VS Code, GCC
 
