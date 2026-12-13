@@ -156,7 +156,8 @@ section {
     font-weight: 500;
 }
 
-.skills-category:first-child .tags span {
+.skills-category:nth-child(1) .tags span,
+.skills-category:nth-child(2) .tags span {
     display: inline-flex;
     align-items: center;
     justify-content: center;
@@ -167,12 +168,14 @@ section {
     transition: transform 0.2s, border-color 0.2s;
 }
 
-.skills-category:first-child .tags span:hover {
+.skills-category:nth-child(1) .tags span:hover,
+.skills-category:nth-child(2) .tags span:hover {
     transform: translateY(-3px);
     border-color: var(--link-color);
 }
 
-.skills-category:first-child .tags span i {
+.skills-category:nth-child(1) .tags span i,
+.skills-category:nth-child(2) .tags span i {
     font-size: 2rem;
     line-height: 1;
 }
