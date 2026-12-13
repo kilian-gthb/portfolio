@@ -156,6 +156,27 @@ section {
     font-weight: 500;
 }
 
+.lang-icons span {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 54px;
+    height: 54px;
+    padding: 0;
+    border-radius: 12px;
+    transition: transform 0.2s, border-color 0.2s;
+}
+
+.lang-icons span:hover {
+    transform: translateY(-3px);
+    border-color: var(--link-color);
+}
+
+.lang-icons span i {
+    font-size: 2rem;
+    line-height: 1;
+}
+
 .projects-grid {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
