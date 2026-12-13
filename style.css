@@ -177,15 +177,6 @@ section {
     line-height: 1;
 }
 
-.lang-icons span {
-    padding: 10px 14px;
-}
-
-.lang-icons span i {
-    font-size: 1.6rem;
-    line-height: 1;
-}
-
 .projects-grid {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
@@ -240,7 +231,7 @@ footer p {
 
 footer a {
     color: var(--text-muted);
-    text-decoration: underline;/* NAV BANNER */
+    text-decoration: underline;
 }
 
 footer a:hover {
